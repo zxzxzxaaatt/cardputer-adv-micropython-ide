@@ -1,0 +1,100 @@
+boast n. 吹牛 / vi. 吹牛；自夸 / vt. 夸口说；自恃有
+bold adj. 大胆的 / n. 粗体 / （计）粗体
+boom n. 繁荣；隆隆声 / vi. 急速发展；发隆隆声 / vt. 使兴旺；发隆隆声
+boost n. 推进；吹捧 / vt. 推进；提高；宣扬；促进
+bother vt. 烦扰；迷惑 / vi. 烦恼；操心 / n. 麻烦；纠纷；讨厌的人
+bounce n. 跳；跳跃；弹力；撞击 / vi. 反跳；弹跳 / vt. 使跳回；撞击 / （计）打回
+bound n. 跃；回跳；范围；边界 / adj. 受约束的；装有封面的；有义务的；关联的；被束缚的；准备去...的；便秘的 / vi. 跳跃；弹起 / vt. 使跳；限制；形成...的疆界 / bind过去式和过去分词 / （计）装订的
+breakthrough n. 突破 / （经）突破；新发现；新进展
+breed n. 种类；品种 / v. 养育；引起；饲养；繁殖
+broadcast n. 广播；传播 / adj. 广播的 / v. 广播 / adv. 经广播；四散地 / （计）广播命令；广播
+bulk n. 大小；体积；大块；大多数 / vt. 显得大；显得重要
+burden n. 负担；重载；担子；责任 / vt. 装货于；烦扰；使负担
+bureau n. 局；办公处 / （经）局；司；处
+burst n. 破裂；突发；爆发 / v. 爆裂；突发；充满 / （计）二进制位组；字符组；脉冲串
+bury vt. 埋葬；埋藏
+bypass n. 旁路 / vt. 省略；绕过；忽视；回避
+byproduct n. 副产品
+calculate v. 计算；预测；计划；打算
+cancel n. 取消；撤消；盖销(邮票) / vt. 取消；删去；抵销；盖销 / vi. 相互抵销 / （计）作废
+caption n. 说明；字幕；标题 / vt. 加上标题；加上说明 / （计）标题
+capture n. 抓取；战利品；捕获之物 / vt. 抓取；获得；迷住 / （计）截获命令
+casual adj. 偶然的；不经意的；便装的 / n. 临时工；待命士兵
+catalog n. 目录；大学概况手册 / vt. 编目录 / （计）目录；编目
+cater v. 提供饮食及服务；投合；迎合
+cease n. 停止 / v. 停止；终了
+census n. 户口普查 / vt. 实施统计调查
+ceremony n. 典礼；仪式；礼节 / （法）典礼；仪式
+certificate n. 证书；证明书 / vt. 发给证明书；用证书批准；用证书证明
+chamber n. 室；房间；枪膛 / vt. 装(弹药)；把...关在室内 / adj. 室内的
+chaos n. 大混乱；混沌 / （化）混沌；浑沌
+charity n. 慈悲；博爱；慈善团体；施舍 / （法）宽大；宽恕；慈善机关
+chart n. 图表；海图 / vt. 制成图表 / （计）图表
+chase n. 追求；狩猎；追逐 / vt. 追捕；追逐；雕刻；在...上镶嵌宝石 / vi. 追赶；奔跑
+cheat n. 欺骗；作弊；骗子 / v. 欺骗；逃脱；骗取
+cherish vt. 珍爱；怀有；爱护
+circumstance n. 环境；状况；事件
+cite vt. 引用；引证；表彰 / （建）引证；指引
+clarify vi. 澄清；阐明 / vt. 使明晰
+classify vt. 分类；归类；分等 / （建）分类；分级；分粒
+clause n. 子句；条款 / （计）子句
+cling vi. 粘紧；附着；紧贴；坚持
+clue n. 线索；暗示 / vt. 暗示；提供线索
+cluster n. 串；丛；群；簇 / vi. 成串；丛生 / vt. 使聚集 / （计）簇
+coincide vi. 一致；符合 / （化）重合
+collapse n. 崩溃；倒塌；虚脱 / vi. 倒塌；崩溃；瓦解 / vt. 使倒塌；折叠 / （计）折叠
+colleague n. 同事；同僚
+collide vi. 碰撞；互撞；抵触
+colony n. 殖民地；移民队 / （医）菌(集)落；菌丛；移民区
+combine v. (使)联合；(使)结合 / n. (企业的)联合；联合收割机
+commit vt. 委托(托付)；犯罪；指派...作战；使承担义务 / （法）犯；做；把...交托给
+commodity n. 农产品；商品；有用的物品 / （经）商品；货物；日用品
+communicate vt. 显露；传达；感染 / vi. 通讯
+commute vt. 交换；折偿；减轻 / vi. 代偿；经常乘车来往
+compact adj. 紧凑的；紧密的；简洁的 / vt. 使紧密结合；压缩 / vi. 变坚实
+companion n. 朋友；陪伴；指南；升降口围罩 / vt. 陪伴
+comparable adj. 可比较的；比得上的
+compel vt. 强迫；迫使
+compensate v. 偿还；补偿；付报酬
+compete vi. 竞争；对抗
+competent adj. 能干的；胜任的；有效的；足够的 / （经）有权的；授权的；胜任的
+compile vt. 编译；编辑；编纂；收集 / （计）编译
+complain v. 抱怨；抗议；控诉
+complement n. 补足物；补语；补数 / vt. 补充；补足 / （计）补码；反相器；补数
+comply vi. 顺从；依从 / （法）遵守；承诺；照做
+component n. 元件；组件；成分 / adj. 组成的；构成的 / （计）组件
+compose vt. 组成；写作；作曲；使平静 / vi. 创作；排字 / （计）编写
+compound n. 混合物；复合词；化合物；院子 / adj. 复合的；混合的；化合的 / vi. 化合；和解；妥协 / vt. 使复合；使化合
+comprehend vt. 理解；包括
+comprehensive adj. 广泛的；有理解力的；综合的 / （经）广泛的；综合的；全面的
+compress vt. 压缩；压紧 / vi. 受压缩小 / （计）压缩程序
+comprise vt. 包含；构成
+compromise n. 妥协；折中；折中方案；和解 / vi. 妥协处理 / vt. 危害
+conceal vt. 隐藏；掩盖；隐瞒 / （法）隐瞒；隐匿；保守秘密
+concede vt. 承认；退让 / vi. 让步
+conceive vt. 构思；认为 / vi. 怀孕
+concentrate n. 浓缩；精选 / v. 集中；专心
+concise adj. 简洁的；简明的
+condemn vt. 判刑；责备；谴责 / （法）定罪；判刑；宣告有罪
+confess v. 承认；坦白；忏悔；供认
+confine vt. 限制；使不外出；禁闭 / vi. 邻接；交界 / n. 边缘；范围；区域
+confirm vt. 证实；确定；批准；使巩固 / （计）确认
+conform vt. 使一致；使遵守；使符合 / vi. 一致；符合；适应
+confront vt. 使面对；对抗；遭遇；使对质；比较 / （法）对证；使对质；比较
+confuse vt. 使混乱；使狼狈；使困惑 / （法）混淆
+congratulate vt. 祝贺；庆贺
+conquer vt. 克服；征服；战胜 / vi. 得胜
+conscience n. 良心 / （法）良心；道德感；正义感
+conscious adj. 有意识的；知觉的；觉察的 / （医）有意识的；清醒的
+consent n. 同意；许可 / vi. 同意；赞同
+consequence n. 结果；重要性 / （法）结果；后果；推断
+conserve n. 蜜饯；果酱 / vt. 保存；使(能量等)守恒
+consist vi. 组成；存在于；一致
+console vt. 安慰；藉慰 / n. 控制台 / （计）控制台
+constitute vt. 构成；组成；任命 / （建）构造；组成
+constrain vt. 强迫；限制；关押
+construct vt. 构造；建造；对...进行构思；作图 / n. 构成物
+consult vi. 商讨；商量；协商；会诊 / vt. 向...请教；查阅；考虑
+consume vt. 消耗；消费；消灭 / vi. 耗尽；毁灭
+contaminate vt. 弄污；弄脏；污染；毒害 / （化）污染
+contempt n. 轻视；轻蔑 / （法）藐视；侮辱；轻视

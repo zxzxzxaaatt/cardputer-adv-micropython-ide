@@ -1,0 +1,100 @@
+distant adj. 远的；疏远的 / （经）远期的
+distinct adj. 清楚的；显著的；不同的
+distinguish v. 区别；辨别
+distort vt. 扭曲；歪曲 / （法）歪区；曲解；纂改
+distribute vt. 分配；散布；分发 / （经）分配；分发
+disturb vt. 扰乱；妨碍；使不安 / （法）滋扰；扰乱
+diverse adj. 不同的；变化多的
+divide vi. 分开；分配；分裂 / vt. 分；分开；分裂；除 / n. 分配；分水岭 / （计）除
+dominate v. 支配；占优势
+donate v. 捐赠
+drag n. 拖；拖累 / v. 拖累；拖拉；沉重缓慢地走；拖动 / （计）拖动
+dramatic adj. 戏剧性的；生动的
+drastic adj. 激烈的 / （医）峻泻药；剧烈的
+drift n. 漂流物；漂流；动向 / v. (使)漂流
+drought n. 干旱；缺乏
+dual adj. 双重的；双的 / n. 双数
+dump n. 垃圾场 / vt. 倾倒；倾销 / vi. 倒垃圾；倾销商品 / （计）转出；转储；倾卸；切断电源
+duplicate n. 副本；复本；复制品 / adj. 复制的；二重的 / vt. 复制；使加倍 / （计）复制
+durable adj. 持久的；耐用的
+dwell vi. 居住；居住(于)；存在(于)
+dynamic adj. 动态的；有活力的；有力的；动力的；不断变化的 / n. 动力；动态 / （计）动态的
+eager adj. 热心的；渴望的；热望的
+earthquake n. 地震
+ease n. 安乐；安逸；悠闲 / vt. 使安乐；使安心；减轻；放松 / vi. 减轻；放松；灵活地移动
+echo n. 回声；回音；回波 / vi. 发回声；随声附和 / vt. 摹仿；重复；反射 / （计）回显；DOS批处理命令:控制MS-DOS命令是否在屏幕上显示
+ecological adj. 生态学的；主张生态保护的 / （法）生态的；生态学的
+educate vt. 教育；培养；训练
+efficient adj. 有效率的；能干的
+elaborate adj. 精细的；详尽的；精心计划(或制作)的 / vt. 详细地说明；用心地制作；发挥 / vi. 变复杂；作详细说明
+elastic n. 松紧带；橡皮筋 / adj. 有弹性的；能伸缩的；可通融的
+elderly adj. 过了中年的；稍老的
+elect n. 当选人；被选的人 / adj. 被选的；选出的 / vt. 选举；选择 / vi. 作选择
+elegant adj. 优雅的；端庄的；高雅的
+element n. 元件；元素；要素 / （计）部分；成分；单元；码元；元件；元素；单元
+elevate vt. 举起；提拔；鼓舞
+eliminate vt. 除去；排除；剔除；消除
+elite n. 精华；精锐；中坚分子
+eloquent adj. 雄辩的；有口才的；有说服力的
+embarrass vt. 使困窘；使局促不安；阻碍
+embrace n. 拥抱 / vt. 拥抱；互相拥抱；包含；收买 / vi. 拥抱
+emerge vi. 浮现；形成；出现；(事实)显露
+emit vt. 发出；放射；发表(意见等)；散发；发行 / （化）放射
+emotion n. 情绪；激动；强烈的情感 / （医）情绪；情感
+emphasis n. 强调；加强；重点；强语气
+empirical adj. 完全跟据经验的；经验主义的 / （医）经验主义的
+employ n. 雇用 / vt. 雇用；使用；使从事于
+enable vt. 使能够 / （计）允许；使能；打开
+enclose vt. 围绕；圈起；放入封套；附上
+encounter n. 相会；相遇；遭遇 / vt. 遇见；邂逅；会战 / vi. 偶然相遇
+encourage vt. 鼓励；支持；激励 / （法）怂恿；煽动；助长
+endeavor n. 努力；尽力 / vi. 努力；尽力
+endorse vt. 支持；赞同；背书于；签署 / （经）赞成；背书
+endure vt. 忍受；忍耐；容忍；耐 / vi. (正式)持久；持续 / （计）仍能工作；继续工作
+enforce vt. 强迫；执行；坚持 / （经）予以强制执行
+engage vi. 答应；从事；交战 / vt. 使忙碌；雇佣；预定；使从事于；使参加
+enhance vt. 提高；加强；增加
+enlarge vt. 扩大；增大 / vi. 扩大；详述
+enormous adj. 巨大的；庞大的
+enrich vt. 使富足；使肥沃
+enroll vt. 登记；使加入 / vi. 参军；注册
+enterprise n. 企业；事业心；进取心；干事业 / （计）企业
+entertain vt. 娱乐；招待；怀抱 / vi. 款待
+enthusiasm n. 巨大的热情；热心
+entitle vt. 给...权利；取名为；给予名称；叫做 / （法）给...权利；使有资格；称呼
+envisage vt. 面对；正视；想象
+epidemic n. 传染病；流行病 / adj. 流行的；传染性的
+equip vt. 装备；配备 / （机）设备；装置
+eradicate vt. 根除；扑灭；根绝；消灭
+erect adj. 直立的；竖立的；笔直的 / vt. 使竖立；使直立；树立；建立 / vi. 勃起
+erode vt. 腐蚀；侵蚀 / vi. 受腐蚀
+erupt vi. 爆发 / vt. 喷出
+establish vt. 建立；确立；制定 / vi. 移植生长
+esteem n. 尊敬；尊重 / vt. 尊敬；尊重；认为
+estimate n. 估计；判断 / vt. 估计；评价；判断 / vi. 估计
+eternal adj. 永恒的；永远的；不灭的
+ethical adj. 伦理的；民族的；民族特有的 / （医）伦理的；道德的
+evaluate vt. 评估；评价；赋值
+evoke vt. 唤起；引起；召(魂) / （法）提审；移送
+evolve vi. 进展；进化；展开 / vt. 使发展；使推断出；使进化
+exaggerate v. 夸大；夸张
+examine v. 检查；调查；考试
+exceed vt. 超过；超越；胜过 / vi. 超过其他
+excel vt. 胜过；优于；擅长 / vi. 胜过其他
+exception n. 例外；除外；异议 / （计）例外；异常
+excess n. 过度；剩于；超过；超额 / adj. 过量的；额外的
+exclude vt. 除外；排除；排斥 / （医）除外(诊断)
+execute vt. 执行；实行；完成；处死；制成 / （计）执行
+exhaust n. 排气；排气装置；废气 / vt. 抽完；用尽；耗尽；使精疲力尽 / vi. 排气
+exhibit n. 显示；显现；展览品；陈列品；展览 / vt. 展现；陈列；展览 / vi. 开展览会
+exile n. 放逐；流放；被放逐者 / vt. 放逐；流放；使背井离乡
+expand vt. 使膨胀；详述；扩张 / vi. 张开；发展 / vt. 展开 / vi. 展开 / （计）展开；DOS外部命令:将原始DOS磁盘上的压缩文件解压缩并拷贝到硬盘上
+expense n. 费用；代价；开支；损失 / （经）费用；开支；将支出转为费用
+expertise n. 专家意见；专门技术 / （法）专门知识；专家意见
+expire vi. 期满；呼气；断气 / vt. 呼出
+explicit adj. 详述的；清楚的；直言的
+exploit n. 功绩；勋绩 / vt. 开发；利用；开拓；剥削
+explore v. 探险；探测；探究
+expose vt. 使暴露；使曝光；揭穿；陈列 / （医）暴露；露置
+extend v. 扩充；延伸；伸展；扩大 / （计）扩展
+extinct adj. 熄灭的；灭绝的；耗尽的 / （法）消灭了的；过时的；无效的
