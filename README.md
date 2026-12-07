@@ -12,11 +12,10 @@
 
 ### 完整源码
 
-仓库根目录的 ZIP 是完整工程（11,363 个文件，解压约 162MB）：
+- [source/](./source/)：可在 GitHub 直接浏览的完整源码目录
+- [CardputerADV_MP3_v12_完整源码_2026-12-06.zip](./CardputerADV_MP3_v12_完整源码_2026-12-06.zip)：一次下载的完整工程，11,363 个文件，解压约 162MB
 
-- [CardputerADV_MP3_v12_完整源码_2026-12-06.zip](./CardputerADV_MP3_v12_完整源码_2026-12-06.zip)
-
-下载后解压即可得到 `application/`、`micropython/`、`boards/`、`usermods/`、`build.sh`、`word/` 和发布说明。
+解压或浏览 `source/` 都可以得到 `application/`、`micropython/`、`boards/`、`usermods/`、`build.sh`、`word/` 和发布说明。
 
 ### 固件与词库
 
@@ -125,9 +124,9 @@ build.sh                    构建脚本
 word/                       10 份词库
 ```
 
-编译依赖：ESP-IDF v5.4.2、`MICROPY_BOARD=M5STACK_CARDPUTER_ADV`、`MICROPY_ROM_TEXT_COMPRESSION=OFF`。完整步骤见 ZIP 内的 `编译说明.md` 与 `README_v12_发布说明.md`。
+编译依赖：ESP-IDF v5.4.2、`MICROPY_BOARD=M5STACK_CARDPUTER_ADV`、`MICROPY_ROM_TEXT_COMPRESSION=OFF`。完整步骤见 `source/编译说明.md` 与 `source/README_v12_发布说明.md`。
 
-> 完整源码以 ZIP 形式提供，避免把 9,971 个文件逐个通过网页提交；解压后目录结构与本地工程完全一致。
+> 根目录 ZIP 和 `source/` 目录内容一致：`source/` 用来在线浏览，ZIP 用来一次下载完整工程。
 
 ---
 
